@@ -1,0 +1,105 @@
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\GUI.exe.config
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\GUI.exe
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\GUI.pdb
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\BLL.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\DTO.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\DAL.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\BLL.pdb
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\DTO.pdb
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\DAL.pdb
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.SuggestedBindingRedirects.cache
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmDangNhap.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.CopyComplete
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.exe
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.pdb
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmMain.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmPhong.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmKhachHang.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmDichVu.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmLoaiPhong.resources
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\Guna.UI2.dll
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmHopDongThue.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmChiTietHD.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmThanhToan.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmLichSuThue.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmMainGuest.resources
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\GUI.frmGioithieu.resources
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\EPPlus.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\EPPlus.Interfaces.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\EPPlus.System.Drawing.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Buffers.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.ComponentModel.Annotations.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Memory.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Numerics.Vectors.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\EPPlus.xml
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Buffers.xml
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Memory.xml
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Numerics.Vectors.xml
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\System.IO.Packaging.dll
+D:\bài tập c#\quanliphongtroda1\GUI\obj\Debug\XuatBaoCaoWordBangMailMergeAspose.frmXuathoadon.resources
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\Aspose.Words.dll
+D:\bài tập c#\quanliphongtroda1\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\GUI.exe.config
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\GUI.exe
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\GUI.pdb
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\BLL.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\DTO.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\EPPlus.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\EPPlus.Interfaces.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\EPPlus.System.Drawing.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\Guna.UI2.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Buffers.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.ComponentModel.Annotations.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.IO.Packaging.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Memory.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Numerics.Vectors.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\DAL.dll
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\BLL.pdb
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\DTO.pdb
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\EPPlus.xml
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Buffers.xml
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Memory.xml
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Numerics.Vectors.xml
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\visual hồng\quanliphongtroda1\GUI\bin\Debug\DAL.pdb
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.SuggestedBindingRedirects.cache
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmChiTietHD.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmDangNhap.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmDichVu.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmGioithieu.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmHopDongThue.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmKhachHang.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmLichSuThue.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmLoaiPhong.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmMain.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmMainGuest.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmPhong.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.frmThanhToan.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\XuatBaoCaoWordBangMailMergeAspose.frmXuathoadon.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.csproj.CopyComplete
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.exe
+D:\visual hồng\quanliphongtroda1\GUI\obj\Debug\GUI.pdb
